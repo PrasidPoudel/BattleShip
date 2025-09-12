@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oi&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🛳BattleShip</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="main">
+      <div class="battleship">BattleShip</div>
+    </div>
+    <div class="GameBoardContainer">
+      <div class="container-1">
+        <div class="player-boat">
+          Number of Boat Skunked:<span class="numP">0</span>
+        </div>
+        <div class="PlayerGameBoard"></div>
+      </div>
+      <div class="container-2">
+        <div class="computer-boat">
+          Number of Boat Skunked:
+          <span class="numC">0</span>
+        </div>
+        <div class="ComputerGameBoard"></div>
+      </div>
+    </div>
+    <dialog class="SetUpBoats">
+      <div class="welcome-message">Welcome To BattleShip</div>
+      <div class="ship-msg">Place Your Carrier</div>
+      <button class="rotate">Rotate</button>
+      <div class="PlaceShip"></div>
+    </dialog>
+    <dialog class="err-msg">
+      <div class="too-long">Ship Length is Too Long</div>
+      <div class="close">❌</div>
+    </dialog>
+    <dialog class="GameOver">
+      <div class="winner"></div>
+      <button class="play-again">Play Again</button>
+    </dialog>
+  </body>
+</html>

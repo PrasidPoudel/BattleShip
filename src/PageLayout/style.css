@@ -1,0 +1,141 @@
+.PlayerGameBoard,
+.ComputerGameBoard,
+.PlaceShip {
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    display: grid;
+    grid-template-columns: repeat(10, 30px);
+    grid-template-rows: repeat(10, 30px);
+}
+
+.PlayerGameBoard>div,
+.ComputerGameBoard>div,
+.PlaceShip>div {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.GameBoardContainer {
+    display: flex;
+    gap: 80px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.SetUpBoats[open] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    background-color: rgb(221, 221, 221);
+}
+
+.welcome-message {
+    font-size: 1.5rem;
+    font-family: sans-serif;
+}
+
+.rotate {
+    padding: 10px 15px;
+    font-size: 1.3em;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+
+.ship-msg {
+    font-size: 1.3em;
+    font-family: monospace;
+}
+
+.close {
+    position: relative;
+    margin-left: 90%;
+    cursor: pointer;
+}
+
+.err-msg[open] {
+    position: relative;
+    height: 100px;
+}
+
+.too-long {
+    position: relative;
+    top: 45px;
+}
+
+.CurrentEdge {
+    background: green;
+}
+
+.container-1,
+.container-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.oi-regular {
+    font-family: "Oi", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.GameOver[open] {
+    background-color: rgb(238, 238, 238);
+    padding: 2rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    width: 200px;
+    height: 200px;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    margin-top: 14px;
+}
+
+.battleship {
+    font-size: 3.5rem;
+    font-family: oi;
+}
+
+.winner {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.7rem;
+}
+
+.play-again {
+    padding: 10px;
+    color: white;
+    border-radius: 10px;
+    background-color: rgb(49, 49, 49);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+body {
+    background-color: rgb(238, 238, 238);
+}
+
+.computer-boat,
+.player-boat {
+    font-size: 1.3em;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ComputerSquare:hover {
+    cursor: pointer;
+}
